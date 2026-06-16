@@ -1,3 +1,9 @@
+This prompt has been reimplemented as an agent skill in my
+[agent-skills](https://github.com/openjck/agent-skills) project. For that
+reason, this project is archived.
+
+---
+
 Scribe is a prompt which instructs an LLM to rewrite rough, disorganized notes
 that are provided to it, while also including an exact copy of those rough
 notes.
